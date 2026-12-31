@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Inter", system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface text-navy min-h-screen;
+  }
+
+  *:focus-visible {
+    @apply outline-none ring-2 ring-brand-blue/60 ring-offset-2 ring-offset-white;
+  }
+}
+
+/* Subtle architectural dot grid for brand panels */
+.bg-brand-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@keyframes shimmer-drift {
+  0% {
+    transform: translate3d(-4%, -4%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(4%, 3%, 0) scale(1.06);
+  }
+  100% {
+    transform: translate3d(-4%, -4%, 0) scale(1);
+  }
+}
+
+.animate-shimmer-drift {
+  animation: shimmer-drift 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-shimmer-drift {
+    animation: none;
+  }
+}

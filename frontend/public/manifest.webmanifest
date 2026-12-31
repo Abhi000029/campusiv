@@ -1,0 +1,17 @@
+{
+  "name": "CampusIV — AI Industrial Visit Planner",
+  "short_name": "CampusIV",
+  "description": "Plan smarter. Visit better. AI-powered Industrial Visit & trip planning platform for colleges.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1F3A",
+  "theme_color": "#0B1F3A",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

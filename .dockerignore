@@ -1,0 +1,39 @@
+# Version control
+.git
+.gitignore
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+!.env.docker.example
+
+# Python caches & virtualenvs
+.venv
+venv
+env
+**/__pycache__
+**/*.py[cod]
+.pytest_cache
+.coverage
+htmlcov
+
+# Local SQLite databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+campusiv.db
+
+# Node & build output
+frontend/node_modules
+frontend/dist
+frontend/dist-ssr
+**/npm-debug.log*
+
+# Misc
+*.log
+.vscode
+.idea
+.DS_Store
+Thumbs.db
